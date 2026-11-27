@@ -1,28 +1,28 @@
 class Detangle < Formula
   desc "Fast dependency analysis and architecture rules for JavaScript and TypeScript"
   homepage "https://github.com/debug-diary-1/detangle"
-  version "0.2.7"
+  version "0.3.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/debug-diary-1/detangle/releases/download/v0.2.7/detangle-0.2.7-aarch64-apple-darwin.tar.gz"
-      sha256 "e4695cb3dcfd47a0db13b278be58371cad6e11460703033b4a2229fb525b459b"
+      url "https://github.com/debug-diary-1/detangle/releases/download/v0.3.0/detangle-0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "7cdfbc3ffce35f6177c63f98353f870375de51bb8ccdbde42c5d18e76a6fae7f"
     end
     on_intel do
-      url "https://github.com/debug-diary-1/detangle/releases/download/v0.2.7/detangle-0.2.7-x86_64-apple-darwin.tar.gz"
-      sha256 "fbd26e146ae3063e1842f3315e8c3790b87f4af70efed105575f15de63e90c0e"
+      url "https://github.com/debug-diary-1/detangle/releases/download/v0.3.0/detangle-0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "9522b567a3f6092aacae6525bcc9df783d4aabf3c01d75e2809ac60998e75519"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/debug-diary-1/detangle/releases/download/v0.2.7/detangle-0.2.7-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "80d0123b4e11a5b6255d2aeed183ae417e9228d19f1f2a3d41bcba3cbbfabe20"
+      url "https://github.com/debug-diary-1/detangle/releases/download/v0.3.0/detangle-0.3.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "cd3631addbadbe76865f96794ce0b38bd7315f7dd7b528c4ceeeeae432787817"
     end
     on_intel do
-      url "https://github.com/debug-diary-1/detangle/releases/download/v0.2.7/detangle-0.2.7-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ca26c3f80abf6458c6f8410752106f29350ef33814d442b72c66ec4a79c2d1fd"
+      url "https://github.com/debug-diary-1/detangle/releases/download/v0.3.0/detangle-0.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "f90f1667e1fa054c83cdb646b38f0edf0b1875aa7fbcc55b02d6323fe12f64ea"
     end
   end
 
